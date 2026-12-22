@@ -485,6 +485,25 @@ footer nav a:hover{color:var(--g)}
 @media(max-width:820px){.parking-card{padding:18px;margin-top:14px}.parking-head{align-items:flex-start;flex-direction:column}.parking-head h3{font-size:20px}.parking-warning{font-size:12px}.parking-zoom{right:7px;bottom:7px;padding:6px 8px;font-size:11px}}
 
 #reviews .two{align-items:start}
+
+/* Academy introduction */
+.about-strengths{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:28px;border:1px solid #dccba1;border-radius:10px;background:#fff;overflow:hidden}
+.about-strengths>div{display:flex;align-items:center;justify-content:center;flex-direction:column;padding:20px 8px;border-left:1px solid #e6ddc9;gap:10px;text-align:center}
+.about-strengths>div:first-child{border-left:0}
+.strength-mark{display:block;width:24px;height:3px;background:var(--g2);border-radius:3px}
+.about-strengths strong{font-size:15px;line-height:1.35;color:var(--k);font-weight:800;word-break:keep-all}
+@media(max-width:420px){.about-strengths>div{padding:16px 4px;gap:8px}.about-strengths strong{font-size:13px}}
+
+.about-enroll-pics .row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.about-enroll-pics .group-photo-frame{width:100%;aspect-ratio:3/2;overflow:hidden;border-radius:10px}
+.about-enroll-pics .p1{width:100%;height:100%;aspect-ratio:3/2;object-fit:cover;object-position:center 82%;transform:scale(1.12);transform-origin:54% 64%}
+.about-txt>p.about-invite{font-weight:700;color:var(--k)}
+.about-enroll-pics .row .p2,.about-enroll-pics .row .p3{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}
+.about-enroll-pics .p2{object-position:center 45%}
+.about-enroll-pics .p3{object-position:center 55%}
+.about-enroll-actions{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap}
+.about-enroll-actions .btn{flex:1;justify-content:center;text-align:center;padding:14px 12px}
+@media(max-width:420px){.about-enroll-actions{gap:8px}.about-enroll-actions .btn{font-size:13px;padding:12px 8px}}
 </style>
 </head>
 <body>
@@ -527,24 +546,19 @@ footer nav a:hover{color:var(--g)}
 
 <section class="sec about" id="about">
   <div class="wrap about-grid">
-    <div class="about-pics">
-      <img class="p1" src="images/gallery/DSC05654.webp" alt="실차 실습 현장" width="1400" height="933" loading="lazy" decoding="async">
-      <div class="row">
-        <img class="p3" src="images/gallery/DSC05598.webp" alt="실습 수업" width="1400" height="933" loading="lazy" decoding="async">
-        <img class="p2" src="images/gallery/DSC05634.webp" alt="광택 실습" width="933" height="1400" loading="lazy" decoding="async">
-      </div>
-    </div>
+    <div class="about-pics about-enroll-pics"><div class="group-photo-frame"><img class="p1" src="images/academy-group.webp" alt="한국카케어전문학원 단체 기념사진" width="1536" height="2048" loading="lazy" decoding="async"></div><div class="row"><img class="p3" src="images/academy-dent-practice.webp" alt="자동차 덴트복원 기술 실습" width="2048" height="1536" loading="lazy" decoding="async"><img class="p2" src="images/8blosoHiL8jyAnPAr9bdNurbk.webp" alt="자동차 광택기를 사용한 실습 교육" width="480" height="360" loading="lazy" decoding="async"></div></div>
     <div class="about-txt">
       <span class="tag">SINCE 2012</span>
-      <h2>왜 한국카케어전문학원인가?<br><span class="kca-graduates">3,420</span>명이 선택한 이유</h2>
-      <p class="about-lead">한국카케어전문학원은 2012년 개원한 국비지원 자동차 내·외장관리 전문 교육기관입니다.</p>
-      <p>국민내일배움카드를 통해 교육비를 지원받을 수 있으며, 평균 경력 15년 이상의 전문 강사진이 기초이론부터 전문 실무기술까지 체계적인 단계별 교육을 제공합니다.</p>
-      <p>수료 후에도 카케어협동조합 102곳의 네트워크를 통해 취업·창업 및 지속적인 기술 교류를 지원합니다.</p>
-      <div class="about-info">
-        <div><small>위치</small><strong>경기도 수원시 권선구 온정로 46</strong></div>
-        <div><small>주차</small><strong>주차 공간 마련</strong></div>
-        <div><small>상담</small><strong><a href="tel:01025198585">010-2519-8585</a></strong></div>
+      <h2>기초부터 현장 실무까지,<br>카케어 전문가로 성장하세요.</h2>
+      <p class="about-lead">한국카케어전문학원은 2012년 개원하여 2013년부터 국비지원 직업훈련과정을 운영해 온 자동차 내·외장관리 전문 교육기관입니다.</p>
+      <p>2019년, 2023년, 2026년 직업능력개발훈련기관 인증평가에서 3년 인증을 획득하였으며, 대학 및 유관기관과의 협력을 통해 전문기술 교육 기반을 지속적으로 확대해 왔습니다.</p>
+      <p class="about-invite">처음 시작하는 분도 기초부터 체계적으로 배우고, 수료 후 취업과 창업까지 도전할 수 있습니다.</p>
+      <div class="about-strengths">
+        <div><span class="strength-mark"></span><strong>전문 강사진</strong></div>
+        <div><span class="strength-mark"></span><strong>실습 중심 교육</strong></div>
+        <div><span class="strength-mark"></span><strong>취업·창업 지원</strong></div>
       </div>
+      <div class="about-enroll-actions"><a href="#courses" class="btn btn--k">교육과정 확인하기</a><a href="#contact" class="btn btn--w">수강 상담하기</a></div>
     </div>
   </div>
 </section>
