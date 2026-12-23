@@ -993,6 +993,7 @@ document.querySelectorAll('#toForm, .js-toForm').forEach(function (a) { a.addEve
 var KCA_FORM_URL = 'https://script.google.com/macros/s/AKfycbybl4KWUZN8bAyHH21yEy4RUeDdJBV03zYc1Vj1mk-ndg4K8h31NcqEBcpEByv6q4kWGg/exec';
 (function () {
   var f = document.getElementById('askForm'), err = document.getElementById('fErr');
+  var naverLeadSent = false;
   f.querySelectorAll('.chips-sel').forEach(function (g) {
     g.addEventListener('click', function (e) {
       var b = e.target.closest('button'); if (!b) return;
@@ -1014,7 +1015,16 @@ var KCA_FORM_URL = 'https://script.google.com/macros/s/AKfycbybl4KWUZN8bAyHH21yE
     var text = '[홈페이지 수강 상담]\n과정: ' + data.course + '\n희망 반: ' + data.cls + '\n성함: ' + data.name + '\n연락처: ' + data.tel + '\n문의: ' + data.msg;
     var done = document.getElementById('fDone');
     if (KCA_FORM_URL) {
-      fetch(KCA_FORM_URL, { method: 'POST', mode: 'no-cors', body: JSON.stringify(data) }).catch(function () {});
+      fetch(KCA_FORM_URL, { method: 'POST', mode: 'no-cors', body: JSON.stringify(data) }).then(function () {
+        // An opaque response indicates a completed request, not verified server acceptance.
+        if (data.website || naverLeadSent) return;
+        try {
+          if (window.wcs && typeof window.wcs.trans === 'function') {
+            window.wcs.trans({ type: 'lead' });
+            naverLeadSent = true;
+          }
+        } catch (e) {}
+      }).catch(function () {});
       document.getElementById('fPreview').textContent = text;
     } else if (/Android|iPhone|iPad|iPod/i.test(navigator.userAgent)) {
       // 온라인 접수 연결 전: 휴대폰 문자 앱으로 학원에 바로 보내기
@@ -1031,6 +1041,19 @@ var KCA_FORM_URL = 'https://script.google.com/macros/s/AKfycbybl4KWUZN8bAyHH21yE
     if (KCA_FORM_URL) f.querySelector('.f-send').hidden = true;
   });
 })();
+</script>
+<!-- NAVER Premium Log Analytics -->
+<script type="text/javascript" src="https://wcs.naver.net/wcslog.js"></script>
+<script type="text/javascript">
+  window.wcs_add = window.wcs_add || {};
+  window.wcs_add["wa"] = "s_36bbb31f1c8c";
+  window._nasa = window._nasa || {};
+  try {
+    if (window.wcs) {
+      window.wcs.inflow("kca2009.com");
+      if (typeof window.wcs_do === "function") window.wcs_do();
+    }
+  } catch (e) {}
 </script>
 </body>
 </html>
