@@ -649,7 +649,7 @@ footer nav a:hover{color:var(--g)}
               <div class="d-dates"></div>
               <div class="course-fees">
                 <h4>2027년 개강 일정 및 교육비</h4>
-                <p class="fee-note fee-older">2026년 12월 28일 개강 과정에는 아래 2027년 과정의 교육비가 적용되지 않습니다.</p>
+                
                 <div class="fee-grid">
                 <div class="fee-card"><span class="fee-type">평일 통합반</span><strong class="fee-name">광택코팅 · 스팀세차</strong><p class="fee-date">2027.02.15 ~ 03.19</p><div class="fee-line"><span>총 교육비</span><b>1,550,000원</b></div><div class="fee-line fee-own"><span>자부담금</span><b>701,100원</b></div><a class="fee-source" href="https://www.work24.go.kr/hr/a/a/3100/selectTracseDetl.do?crseTracseSe=C0061&amp;tracseId=AIG20260000564864&amp;tracseTme=1&amp;trainstCstmrId=500020025145" target="_blank" rel="noopener">고용24 과정 확인 ↗</a></div>
                 <div class="fee-card"><span class="fee-type">주말 개별반</span><strong class="fee-name">자동차 광택코팅</strong><p class="fee-date">2027.02.21 ~ 04.11</p><div class="fee-line"><span>총 교육비</span><b>1,050,000원</b></div><div class="fee-line fee-own"><span>자부담금</span><b>540,660원</b></div><a class="fee-source" href="https://www.work24.go.kr/hr/a/a/3100/selectTracseDetl.do?crseTracseSe=C0061&amp;tracseId=AIG20260000568507&amp;tracseTme=1&amp;trainstCstmrId=500020025145" target="_blank" rel="noopener">고용24 과정 확인 ↗</a></div>
@@ -1012,6 +1012,20 @@ dialog.addEventListener('click',function(e){if(e.target===dialog)dialog.close();
 <script src="js/sheet.js"></script>
 <script>
 kcaSchedule(function (d) {
+  // 2027년 모집 공지: 임박한 2026-12-28 광택 통합반은 홈페이지에서 제외.
+  // 구글 시트 원본은 유지; 2월 과정은 고용24 확인 일정이며 시트의 신규 일정이 우선.
+  var oldStart = new Date(2026, 11, 28).getTime();
+  var newStart = new Date(2027, 1, 15), newEnd = new Date(2027, 2, 19);
+  d.list = d.list.filter(function (it) {
+    return !(it.course === '광택' && it.cls === '평일반' && it.start.getTime() === oldStart);
+  });
+  if (d.today <= newEnd && !d.list.some(function (it) { return it.course === '광택' && it.cls === '평일반'; })) {
+    d.list.push({course:'광택', cls:'평일반', start:newStart, end:newEnd, ongoing:newStart <= d.today});
+  }
+  d.list.sort(function (a,b) { return a.start - b.start; });
+  d.by['광택']['평일반'] = d.list.filter(function (it) {
+    return it.course === '광택' && it.cls === '평일반';
+  })[0] || null;
   var NAMES = { 광택: '광택·스팀세차', 덴트: '덴트복원', 랩핑: '랩핑', 썬팅: '썬팅' };
   var n = d.list.filter(function (x) { return !x.ongoing; })[0] || d.list[0], nx = document.querySelector('#next .nx');
   if (n) { nx.querySelector('b').textContent = d.fmt(n.start); nx.querySelector('span').textContent = NAMES[n.course] + ' ' + (n.cls || ''); }
