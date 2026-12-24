@@ -531,6 +531,25 @@ footer nav a:hover{color:var(--g)}
 #contact .f-send:focus-visible,#contact .chips-sel button:focus-visible,#contact .tel:focus-visible{outline:2px solid #a8822b;outline-offset:3px}
 @media(max-width:820px){#contact .wrap{padding-block:50px;gap:16px}#contact .cta-info{padding:30px 18px 26px}#contact .ask-form{padding:23px 18px}#contact .f-row{grid-template-columns:1fr 1fr;gap:8px}#contact .ask-form input[type=text],#contact .ask-form input[type=tel]{padding:12px 9px;font-size:13px}}
 
+
+/* Course fees — visible in expanded course details only */
+.course-fees{margin-top:20px}
+.course-fees h4{margin:0 0 12px}
+.fee-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:10px}
+.fee-card{min-width:0;display:flex;flex-direction:column;gap:6px;padding:16px;border:1px solid var(--sv);border-radius:10px;background:var(--w)}
+.fee-type{font-size:12px;color:var(--g);font-weight:800}
+.fee-name{font-size:16px;font-weight:800;color:var(--k);line-height:1.4}
+.fee-date{font-size:13px;color:var(--s);margin:0 0 5px}
+.fee-line{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:13px;color:var(--s);line-height:1.5;border-top:1px solid var(--sv);padding-top:8px}
+.fee-line b{color:var(--k);white-space:nowrap;font-size:14px}
+.fee-own{font-weight:800;color:var(--k)}
+.fee-own b{color:#92711f;font-size:19px;letter-spacing:-.035em}
+.fee-source{align-self:flex-start;font-size:12px;font-weight:700;text-decoration:underline;color:#80601a;margin-top:auto;padding-top:5px}
+.fee-source:focus-visible{outline:2px solid var(--g);outline-offset:3px}
+.fee-note{font-size:12px;line-height:1.6;color:var(--s);margin:10px 0 0}
+.fee-older{border-left:3px solid var(--g2);padding-left:9px;margin:0 0 10px}
+@media(max-width:820px){.fee-grid{grid-template-columns:1fr}.fee-card{padding:14px}.fee-own b{font-size:18px}}
+
 </style>
 </head>
 <body>
@@ -628,6 +647,16 @@ footer nav a:hover{color:var(--g)}
                 </ul>
                 <h4>개강 일정</h4>
               <div class="d-dates"></div>
+              <div class="course-fees">
+                <h4>2027년 개강 일정 및 교육비</h4>
+                <p class="fee-note fee-older">2026년 12월 28일 개강 과정에는 아래 2027년 과정의 교육비가 적용되지 않습니다.</p>
+                <div class="fee-grid">
+                <div class="fee-card"><span class="fee-type">평일 통합반</span><strong class="fee-name">광택코팅 · 스팀세차</strong><p class="fee-date">2027.02.15 ~ 03.19</p><div class="fee-line"><span>총 교육비</span><b>1,550,000원</b></div><div class="fee-line fee-own"><span>자부담금</span><b>701,100원</b></div><a class="fee-source" href="https://www.work24.go.kr/hr/a/a/3100/selectTracseDetl.do?crseTracseSe=C0061&amp;tracseId=AIG20260000564864&amp;tracseTme=1&amp;trainstCstmrId=500020025145" target="_blank" rel="noopener">고용24 과정 확인 ↗</a></div>
+                <div class="fee-card"><span class="fee-type">주말 개별반</span><strong class="fee-name">자동차 광택코팅</strong><p class="fee-date">2027.02.21 ~ 04.11</p><div class="fee-line"><span>총 교육비</span><b>1,050,000원</b></div><div class="fee-line fee-own"><span>자부담금</span><b>540,660원</b></div><a class="fee-source" href="https://www.work24.go.kr/hr/a/a/3100/selectTracseDetl.do?crseTracseSe=C0061&amp;tracseId=AIG20260000568507&amp;tracseTme=1&amp;trainstCstmrId=500020025145" target="_blank" rel="noopener">고용24 과정 확인 ↗</a></div>
+                <div class="fee-card"><span class="fee-type">주말 개별반</span><strong class="fee-name">디테일링 스팀세차</strong><p class="fee-date">2027.04.24 ~ 05.09</p><div class="fee-line"><span>총 교육비</span><b>550,000원</b></div><div class="fee-line fee-own"><span>자부담금</span><b>346,270원</b></div></div>
+                </div>
+                <p class="fee-note">일반훈련생 기준 · 개인별 국비지원 유형에 따라 자부담금이 달라질 수 있습니다. (고용24 등록 회차 기준, 2026.12.24 확인)</p>
+              </div>
               <div class="d-btns">
                 <a href="https://www.work24.go.kr/hr/a/a/1100/trnnCrsInf.do?dghtSe=A&amp;traingMthCd=A&amp;endDate=20271021&amp;trng_prd=A&amp;pageSize=10&amp;startDate_datepicker=2026-10-21&amp;topMenuYn=&amp;tracseId=AIG20240000478461&amp;totamtSuptYn=A&amp;crseTracseSeNum=&amp;keyword=&amp;area=00%7C%EC%A0%84%EA%B5%AD+%EC%A0%84%EC%B2%B4&amp;orderKey=2&amp;kdgLinkYn=&amp;srchType=all_type&amp;crseTracseSe=A%7C%ED%9B%88%EB%A0%A8%EC%9C%A0%ED%98%95+%EC%A0%84%EC%B2%B4&amp;tranRegister=&amp;trng_type=A&amp;mberId=&amp;pageId=2&amp;noTrngPay=Y&amp;endDate_datepicker=2027-10-21&amp;monthGubun=&amp;pageOrder=2ASC&amp;startTrngPay=&amp;startDate=20261021&amp;endTrngPay=&amp;tracseTme=13&amp;keyword1=&amp;keyword2=&amp;orderBy=ASC&amp;currentTab=1&amp;pop=&amp;pageRow=10&amp;ncsSearchKeyword=&amp;keywordTrngNm=%ED%95%9C%EA%B5%AD%EC%B9%B4%EC%BC%80%EC%96%B4%EC%A0%84%EB%AC%B8%ED%95%99%EC%9B%90&amp;keywordType=1&amp;gb=&amp;kDgtlYn=&amp;mberSe=&amp;max_trng=&amp;totTraingTime=A&amp;i2=A&amp;areaSearchKeyword=&amp;programMenuIdentification=EBG020000000310&amp;min_trng=&amp;pageIndex=1&amp;chkNoTrngPay=&amp;bgrlInstYn=&amp;crseTracseSeKDT=&amp;ncs=&amp;gvrnInstt=&amp;selectNCSKeyword=&amp;compareArgArr=&amp;action=trnnCrsInfPost.do" target="_blank" rel="noopener" class="btn btn--g">수강신청 <small>고용24 ↗</small></a>
                 <a href="#contact" class="btn btn--w js-toForm">✉ 문자 상담 남기기</a>
@@ -672,6 +701,14 @@ footer nav a:hover{color:var(--g)}
                 </ul>
                 <h4>개강 일정</h4>
               <div class="d-dates"></div>
+              <div class="course-fees">
+                <h4>2027년 개강 일정 및 교육비</h4>
+                
+                <div class="fee-grid">
+                <div class="fee-card"><span class="fee-type">평일반</span><strong class="fee-name">자동차 덴트복원</strong><p class="fee-date">2027.01.18 ~ 02.04</p><div class="fee-line"><span>총 교육비</span><b>1,100,000원</b></div><div class="fee-line fee-own"><span>자부담금</span><b>624,620원</b></div><a class="fee-source" href="https://www.work24.go.kr/hr/a/a/3100/selectTracseDetl.do?crseTracseSe=C0061&amp;tracseId=AIG20260000568746&amp;tracseTme=1&amp;trainstCstmrId=500020025145" target="_blank" rel="noopener">고용24 과정 확인 ↗</a></div>
+                </div>
+                <p class="fee-note">일반훈련생 기준 · 개인별 국비지원 유형에 따라 자부담금이 달라질 수 있습니다. (고용24 등록 회차 기준, 2026.12.24 확인)</p>
+              </div>
               <div class="d-btns">
                 <a href="https://www.work24.go.kr/hr/a/a/1100/trnnCrsInf.do?dghtSe=A&amp;traingMthCd=A&amp;endDate=20271021&amp;trng_prd=A&amp;pageSize=10&amp;startDate_datepicker=2026-10-21&amp;topMenuYn=&amp;tracseId=AIG20240000478461&amp;totamtSuptYn=A&amp;crseTracseSeNum=&amp;keyword=&amp;area=00%7C%EC%A0%84%EA%B5%AD+%EC%A0%84%EC%B2%B4&amp;orderKey=2&amp;kdgLinkYn=&amp;srchType=all_type&amp;crseTracseSe=A%7C%ED%9B%88%EB%A0%A8%EC%9C%A0%ED%98%95+%EC%A0%84%EC%B2%B4&amp;tranRegister=&amp;trng_type=A&amp;mberId=&amp;pageId=2&amp;noTrngPay=Y&amp;endDate_datepicker=2027-10-21&amp;monthGubun=&amp;pageOrder=2ASC&amp;startTrngPay=&amp;startDate=20261021&amp;endTrngPay=&amp;tracseTme=13&amp;keyword1=&amp;keyword2=&amp;orderBy=ASC&amp;currentTab=1&amp;pop=&amp;pageRow=10&amp;ncsSearchKeyword=&amp;keywordTrngNm=%ED%95%9C%EA%B5%AD%EC%B9%B4%EC%BC%80%EC%96%B4%EC%A0%84%EB%AC%B8%ED%95%99%EC%9B%90&amp;keywordType=1&amp;gb=&amp;kDgtlYn=&amp;mberSe=&amp;max_trng=&amp;totTraingTime=A&amp;i2=A&amp;areaSearchKeyword=&amp;programMenuIdentification=EBG020000000310&amp;min_trng=&amp;pageIndex=1&amp;chkNoTrngPay=&amp;bgrlInstYn=&amp;crseTracseSeKDT=&amp;ncs=&amp;gvrnInstt=&amp;selectNCSKeyword=&amp;compareArgArr=&amp;action=trnnCrsInfPost.do" target="_blank" rel="noopener" class="btn btn--g">수강신청 <small>고용24 ↗</small></a>
                 <a href="#contact" class="btn btn--w js-toForm">✉ 문자 상담 남기기</a>
@@ -716,6 +753,14 @@ footer nav a:hover{color:var(--g)}
                 </ul>
                 <h4>개강 일정</h4>
               <div class="d-dates"></div>
+              <div class="course-fees">
+                <h4>2027년 개강 일정 및 교육비</h4>
+                
+                <div class="fee-grid">
+                <div class="fee-card"><span class="fee-type">평일반</span><strong class="fee-name">자동차 랩핑 입문</strong><p class="fee-date">2027.03.08 ~ 03.25</p><div class="fee-line"><span>총 교육비</span><b>1,100,000원</b></div><div class="fee-line fee-own"><span>자부담금</span><b>624,620원</b></div><a class="fee-source" href="https://www.work24.go.kr/hr/a/a/3100/selectTracseDetl.do?crseTracseSe=C0061&amp;tracseId=AIG20260000566079&amp;tracseTme=1&amp;trainstCstmrId=500020025145" target="_blank" rel="noopener">고용24 과정 확인 ↗</a></div>
+                </div>
+                <p class="fee-note">일반훈련생 기준 · 개인별 국비지원 유형에 따라 자부담금이 달라질 수 있습니다. (고용24 등록 회차 기준, 2026.12.24 확인)</p>
+              </div>
               <div class="d-btns">
                 <a href="https://www.work24.go.kr/hr/a/a/1100/trnnCrsInf.do?dghtSe=A&amp;traingMthCd=A&amp;endDate=20271021&amp;trng_prd=A&amp;pageSize=10&amp;startDate_datepicker=2026-10-21&amp;topMenuYn=&amp;tracseId=AIG20240000478461&amp;totamtSuptYn=A&amp;crseTracseSeNum=&amp;keyword=&amp;area=00%7C%EC%A0%84%EA%B5%AD+%EC%A0%84%EC%B2%B4&amp;orderKey=2&amp;kdgLinkYn=&amp;srchType=all_type&amp;crseTracseSe=A%7C%ED%9B%88%EB%A0%A8%EC%9C%A0%ED%98%95+%EC%A0%84%EC%B2%B4&amp;tranRegister=&amp;trng_type=A&amp;mberId=&amp;pageId=2&amp;noTrngPay=Y&amp;endDate_datepicker=2027-10-21&amp;monthGubun=&amp;pageOrder=2ASC&amp;startTrngPay=&amp;startDate=20261021&amp;endTrngPay=&amp;tracseTme=13&amp;keyword1=&amp;keyword2=&amp;orderBy=ASC&amp;currentTab=1&amp;pop=&amp;pageRow=10&amp;ncsSearchKeyword=&amp;keywordTrngNm=%ED%95%9C%EA%B5%AD%EC%B9%B4%EC%BC%80%EC%96%B4%EC%A0%84%EB%AC%B8%ED%95%99%EC%9B%90&amp;keywordType=1&amp;gb=&amp;kDgtlYn=&amp;mberSe=&amp;max_trng=&amp;totTraingTime=A&amp;i2=A&amp;areaSearchKeyword=&amp;programMenuIdentification=EBG020000000310&amp;min_trng=&amp;pageIndex=1&amp;chkNoTrngPay=&amp;bgrlInstYn=&amp;crseTracseSeKDT=&amp;ncs=&amp;gvrnInstt=&amp;selectNCSKeyword=&amp;compareArgArr=&amp;action=trnnCrsInfPost.do" target="_blank" rel="noopener" class="btn btn--g">수강신청 <small>고용24 ↗</small></a>
                 <a href="#contact" class="btn btn--w js-toForm">✉ 문자 상담 남기기</a>
@@ -760,6 +805,15 @@ footer nav a:hover{color:var(--g)}
                 </ul>
                 <h4>개강 일정</h4>
               <div class="d-dates"></div>
+              <div class="course-fees">
+                <h4>2027년 개강 일정 및 교육비</h4>
+                
+                <div class="fee-grid">
+                <div class="fee-card"><span class="fee-type">평일반</span><strong class="fee-name">자동차 썬팅 입문</strong><p class="fee-date">2027.02.16 ~ 03.05</p><div class="fee-line"><span>총 교육비</span><b>1,050,000원</b></div><div class="fee-line fee-own"><span>자부담금</span><b>574,620원</b></div><a class="fee-source" href="https://www.work24.go.kr/hr/a/a/3100/selectTracseDetl.do?crseTracseSe=C0061&amp;tracseId=AIG20260000554348&amp;tracseTme=1&amp;trainstCstmrId=500020025145" target="_blank" rel="noopener">고용24 과정 확인 ↗</a></div>
+                <div class="fee-card"><span class="fee-type">주말반</span><strong class="fee-name">자동차 썬팅 입문</strong><p class="fee-date">2027.03.06 ~ 04.18</p><div class="fee-line"><span>총 교육비</span><b>1,050,000원</b></div><div class="fee-line fee-own"><span>자부담금</span><b>574,620원</b></div><a class="fee-source" href="https://www.work24.go.kr/hr/a/a/3100/selectTracseDetl.do?crseTracseSe=C0061&amp;tracseId=AIG20260000554348&amp;tracseTme=2&amp;trainstCstmrId=500020025145" target="_blank" rel="noopener">고용24 과정 확인 ↗</a></div>
+                </div>
+                <p class="fee-note">일반훈련생 기준 · 개인별 국비지원 유형에 따라 자부담금이 달라질 수 있습니다. (고용24 등록 회차 기준, 2026.12.24 확인)</p>
+              </div>
               <div class="d-btns">
                 <a href="https://www.work24.go.kr/hr/a/a/1100/trnnCrsInf.do?dghtSe=A&amp;traingMthCd=A&amp;endDate=20271021&amp;trng_prd=A&amp;pageSize=10&amp;startDate_datepicker=2026-10-21&amp;topMenuYn=&amp;tracseId=AIG20240000478461&amp;totamtSuptYn=A&amp;crseTracseSeNum=&amp;keyword=&amp;area=00%7C%EC%A0%84%EA%B5%AD+%EC%A0%84%EC%B2%B4&amp;orderKey=2&amp;kdgLinkYn=&amp;srchType=all_type&amp;crseTracseSe=A%7C%ED%9B%88%EB%A0%A8%EC%9C%A0%ED%98%95+%EC%A0%84%EC%B2%B4&amp;tranRegister=&amp;trng_type=A&amp;mberId=&amp;pageId=2&amp;noTrngPay=Y&amp;endDate_datepicker=2027-10-21&amp;monthGubun=&amp;pageOrder=2ASC&amp;startTrngPay=&amp;startDate=20261021&amp;endTrngPay=&amp;tracseTme=13&amp;keyword1=&amp;keyword2=&amp;orderBy=ASC&amp;currentTab=1&amp;pop=&amp;pageRow=10&amp;ncsSearchKeyword=&amp;keywordTrngNm=%ED%95%9C%EA%B5%AD%EC%B9%B4%EC%BC%80%EC%96%B4%EC%A0%84%EB%AC%B8%ED%95%99%EC%9B%90&amp;keywordType=1&amp;gb=&amp;kDgtlYn=&amp;mberSe=&amp;max_trng=&amp;totTraingTime=A&amp;i2=A&amp;areaSearchKeyword=&amp;programMenuIdentification=EBG020000000310&amp;min_trng=&amp;pageIndex=1&amp;chkNoTrngPay=&amp;bgrlInstYn=&amp;crseTracseSeKDT=&amp;ncs=&amp;gvrnInstt=&amp;selectNCSKeyword=&amp;compareArgArr=&amp;action=trnnCrsInfPost.do" target="_blank" rel="noopener" class="btn btn--g">수강신청 <small>고용24 ↗</small></a>
                 <a href="#contact" class="btn btn--w js-toForm">✉ 문자 상담 남기기</a>
