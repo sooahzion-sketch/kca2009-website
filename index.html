@@ -1017,7 +1017,7 @@ kcaSchedule(function (d) {
   var oldStart = new Date(2026, 11, 28).getTime();
   var newStart = new Date(2027, 1, 15), newEnd = new Date(2027, 2, 19);
   d.list = d.list.filter(function (it) {
-    return !(it.course === '광택' && it.cls === '평일반' && it.start.getTime() === oldStart);
+    return !(it.course === '광택' && it.cls === '평일반' && (it.start.getTime() === oldStart || (it.end && it.end < it.start)));
   });
   if (d.today <= newEnd && !d.list.some(function (it) { return it.course === '광택' && it.cls === '평일반'; })) {
     d.list.push({course:'광택', cls:'평일반', start:newStart, end:newEnd, ongoing:newStart <= d.today});
