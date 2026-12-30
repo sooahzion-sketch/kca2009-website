@@ -614,6 +614,58 @@ footer nav a:hover{color:var(--g)}
   #courses #acc:not(.open) .face .c-dates{min-height:0}
   }
 
+
+/* 국비지원 안내 — 기존 검정·골드 색상 유지 */
+#support .support-head{text-align:center;margin-bottom:30px}
+#support .support-head h2{word-break:keep-all}
+#support .support-panel{background:var(--w);border:1px solid var(--sv);border-radius:12px;padding:32px;box-shadow:0 12px 30px rgba(18,19,20,.045)}
+#support .support-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+#support .support-card{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;text-align:center;background:var(--pearl);border:1px solid var(--sv);border-radius:8px;padding:25px 10px;min-width:0;word-break:keep-all}
+#support .support-card svg,#support .support-steps svg{color:var(--g);flex:none}
+#support .support-card span{font-size:14px;color:var(--s);font-weight:500}
+#support .support-card strong{font-size:clamp(21px,2.5vw,32px);font-weight:900;line-height:1.35;letter-spacing:-.055em;white-space:nowrap}
+#support .support-card:first-child strong{color:#89691c}
+#support .support-card small{font-size:12px;color:var(--s);line-height:1.5}
+#support .support-process{margin-top:28px;border-top:1px solid var(--sv);padding-top:24px;text-align:center}
+#support .support-process h3{font-size:21px;font-weight:900;letter-spacing:-.04em;margin-bottom:18px}
+#support .support-steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));list-style:none;gap:22px;padding:0;margin:0}
+#support .support-steps li{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;background:var(--pearl);border:1px solid var(--sv);border-radius:8px;padding:18px 8px;text-align:center;word-break:keep-all}
+#support .support-steps li:not(:last-child)::after{content:"";position:absolute;right:-15px;top:calc(50% - 4px);width:8px;height:8px;border-top:2px solid var(--sv3);border-right:2px solid var(--sv3);transform:rotate(45deg)}
+#support .support-steps strong{font-size:16px;line-height:1.4}
+#support .support-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:28px auto 0;max-width:660px}
+#support .support-actions .btn{min-height:52px;padding:12px 10px;text-align:center;word-break:keep-all}
+#support .support-consult{background:var(--k);color:var(--g2)}
+#support .support-actions .btn:hover{filter:brightness(.96)}
+#support .support-actions .btn:focus-visible{outline:2px solid var(--g);outline-offset:3px}
+#support .support-note{margin-top:16px;text-align:center;color:var(--s);font-size:12px;word-break:keep-all}
+#career{padding-top:0}
+#career .sh{text-align:center;margin-bottom:24px}
+#career .career-panel{padding:24px 28px}
+#career .after{grid-template-columns:repeat(4,minmax(0,1fr));margin-top:0;gap:10px}
+#career .after div{min-width:0;word-break:keep-all}
+#career .ask{max-width:600px;margin:18px auto 0}
+@media(max-width:820px){
+ #support .support-panel{padding:22px 14px}
+ #support .support-cards{gap:7px}
+ #support .support-card{padding:18px 5px}
+ #support .support-card span{font-size:12px}
+ #support .support-card strong{font-size:clamp(15px,3.7vw,24px)}
+ #support .support-card small{font-size:11px}
+ #support .support-steps{gap:12px}
+ #support .support-steps li{padding:14px 4px}
+ #support .support-steps li:not(:last-child)::after{right:-9px;width:6px;height:6px}
+ #support .support-steps strong{font-size:13px}
+ #support .support-note{font-size:11px}
+ #career .career-panel{padding:20px 14px}
+ #career .after{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:420px){
+ #support .support-head h2{font-size:25px}
+ #support .support-actions .btn{font-size:12px}
+ #support .support-steps strong{font-size:12px}
+ #support .support-card strong{font-size:clamp(14px,3.7vw,16px);white-space:normal}
+}
+
 </style>
 </head>
 <body>
@@ -792,19 +844,42 @@ footer nav a:hover{color:var(--g)}
 
 <section class="sec" id="support">
   <div class="wrap">
-    <div class="sh"><span class="tag">SUPPORT</span><h2>교육비의 절반, 국가가 부담합니다</h2><p>내일배움카드 하나면 됩니다.</p></div>
-    <div class="gov">
-      <div class="gbox hl"><span class="tag">국비 지원율</span><div class="pct">40~70%</div><p style="color:var(--s)">과정별 지원율이 다르며, 정확한 금액은 전화로 안내해 드립니다. 재직자·구직자 모두 대상입니다.</p></div>
-      <div class="gbox"><span class="tag">수료 후 지원</span><h3>배우고 끝이 아닙니다</h3>
-        <div class="net"><span><b>카케어협동조합 네트워크</b>로<br>수료 후에도 창업·취업·기술 교류가 계속 이어집니다</span></div>
-        <div class="after">
-          <div><strong>창업 컨설팅</strong><span>외장관리 사업 시작을 함께 준비</span></div>
-          <div><strong>취업</strong><span>협동조합 네트워크로 연결</span></div>
-          <div><strong>자재 공급</strong><span>시공에 필요한 자재 지원</span></div>
-          <div><strong>기술 교류</strong><span>현장 기술을 계속 나누는 모임</span></div>
-        </div>
-        <a href="tel:01025198585" class="ask">수료 후 진로가 궁금하다면 <b>☎ 010-2519-8585</b></a>
+    <div class="sh support-head"><span class="tag">GOVERNMENT SUPPORT</span><h2>국비지원으로 부담은 줄이고,<br>전문기술의 경쟁력은 높이세요.</h2><p>국민내일배움카드를 통한 교육비 지원</p></div>
+    <div class="support-panel">
+      <div class="support-cards">
+        <div class="support-card"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 8V6a2 2 0 0 0-2-2H6a3 3 0 0 0 0 6h14a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H6a4 4 0 0 1-4-4V7"/><path d="M22 13h-4a1.5 1.5 0 0 0 0 3h4"/></svg><span>훈련비 지원 한도</span><strong>300~500만원</strong><small>기본 300만원 · 대상별 추가 지원</small></div>
+        <div class="support-card"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></svg><span>지원 대상</span><strong>구직자·재직자</strong><small>자격요건 충족 시</small></div>
+        <div class="support-card"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 9h20M6 15h4"/></svg><span>지원 기간</span><strong>5년</strong><small>국민내일배움카드 유효기간</small></div>
       </div>
+      <div class="support-process">
+        <h3>국비지원 수강신청 절차</h3>
+        <ol class="support-steps">
+          <li><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 9h20M6 15h4"/></svg><strong>카드 발급</strong></li>
+          <li><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="5" y="4" width="14" height="18" rx="2"/><rect x="9" y="2" width="6" height="4" rx="1"/><path d="m9 14 2 2 4-4"/></svg><strong>수강 신청</strong></li>
+          <li><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 8V6a2 2 0 0 0-2-2H6a3 3 0 0 0 0 6h14a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H6a4 4 0 0 1-4-4V7"/><path d="M22 13h-4a1.5 1.5 0 0 0 0 3h4"/></svg><strong>자부담금 결제</strong></li>
+          <li><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m2 10 10-5 10 5-10 5zM6 12v5c3 3 9 3 12 0v-5M22 10v6"/></svg><strong>교육 시작</strong></li>
+        </ol>
+      </div>
+      <div class="support-actions">
+        <a href="#contact" class="btn support-consult js-toForm">국비지원 상담하기</a>
+        <a href="https://www.work24.go.kr/hr/h/a/1100/selectIssuGudn.do" class="btn btn--g" target="_blank" rel="noopener noreferrer">국민내일배움카드 신청</a>
+      </div>
+      <p class="support-note">※ 실제 지원금액과 본인부담금은 교육과정 및 개인별 지원자격에 따라 다릅니다. 140시간 이상 과정은 고용센터 상담이 필요합니다.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="career">
+  <div class="wrap">
+    <div class="sh"><span class="tag">CAREER SUPPORT</span><h2>수료 후에도 이어지는 취업·창업 지원</h2><p>카케어협동조합 네트워크를 통해 새로운 시작을 함께 준비합니다.</p></div>
+    <div class="gbox career-panel">
+      <div class="after">
+        <div><strong>창업 컨설팅</strong><span>외장관리 사업 시작을 함께 준비</span></div>
+        <div><strong>취업</strong><span>협동조합 네트워크로 연결</span></div>
+        <div><strong>자재 공급</strong><span>시공에 필요한 자재 지원</span></div>
+        <div><strong>기술 교류</strong><span>현장 기술을 계속 나누는 모임</span></div>
+      </div>
+      <a href="tel:01025198585" class="ask">수료 후 진로가 궁금하다면 <b>☎ 010-2519-8585</b></a>
     </div>
   </div>
 </section>
